@@ -1,4 +1,4 @@
-![](C:\Users\welke\OneDrive\Documentos\Concurso)### Bem vindos,
+Bem vindos,
 
 Integrantes do Grupo desenvolvimento II
 
