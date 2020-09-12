@@ -3,7 +3,9 @@
 Integrantes do Grupo desenvolvimento II
 
 Nome: Francisco Fabricio Soares
+
 Nome: Gabriel de Abreu Meirelles
+
 Nome: Welker Silverio De Campos
 
 Tema: 1 - 'Alguém Compra coisas de outro alguém mediante a pagamento e responsabilidade de entrega dessas coisas.
